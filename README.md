@@ -1,5 +1,7 @@
 # Customer Segmentation with K-Means
 
+**Live project:** https://mall-customer-segmentation-pi.vercel.app
+
 This project clusters mall customers using standardized age, annual income, and
 spending score. Customer ID is excluded, and gender is reserved for post-cluster
 profiling to avoid inventing an arbitrary gender distance.
